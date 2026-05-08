@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/rhtap_qe/e2e-tests-java-springboot-czrfoaph:067a3082211dac5f3204eb6538cc24d3852d9931
+        - image: quay.io/rhtap_qe/e2e-tests-java-springboot-czrfoaph:0a1dec958977a27fc53cf257d8ac5be0ec2f901d
           name: container-image
